@@ -1,3 +1,6 @@
-#include <iostream>
+#include <application.hpp>
 
-int main() { std::cout << "hellll" << std::endl; }
+int main() {
+  Application app;
+  return app.run();
+}
